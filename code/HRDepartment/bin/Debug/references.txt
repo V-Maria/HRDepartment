@@ -1,0 +1,18 @@
+﻿Department;1;Отдел кадров
+Department;2;Бухгалтерия
+Department;3;Отдел разработки
+Department;4;Отдел продаж
+Department;5;Техническая поддержка
+Department;6;Администрация
+Position;1;Генеральный директор
+Position;2;Начальник отдела
+Position;3;Менеджер
+Position;4;Бухгалтер
+Position;5;Программист
+Position;6;Системный администратор
+Position;7;Специалист по кадрам
+Education;1;Высшее
+Education;2;Среднее специальное
+Education;3;Среднее
+Education;4;Неоконченное высшее
+Education;5;Кандидат наук
