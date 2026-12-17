@@ -1,0 +1,484 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="LEgWT-Z55fXjZQxzm2vS">
+    <mxGraphModel dx="3761" dy="2511" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-12" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-6" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.05555555555555555;" value="Проверка файла" vertex="1">
+          <mxGeometry height="60" width="180" x="980" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-10" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ghzNRCNtP_BJiA82vdsf-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1069.5542168674701" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-16" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Существует ли файл с данными о сотрудниках?" vertex="1">
+          <mxGeometry height="80" width="170" x="980" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-23" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-8" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Запись данных из файла в программу" vertex="1">
+          <mxGeometry height="40" width="190" x="975" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="50" x="1080" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-24" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="580" />
+              <mxPoint x="1070" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-15" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Заполнение начальных данных по умолчанию" vertex="1">
+          <mxGeometry height="50" width="180" x="1220" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="50" x="1200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-27" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-18" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Существует ли файл с данными о справочниках?" vertex="1">
+          <mxGeometry height="80" width="170" x="985" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-28" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-21" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.05555555555555555;" value="Проверка файла" vertex="1">
+          <mxGeometry height="60" width="180" x="985" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-36" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-22" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Запись данных из файла в программу" vertex="1">
+          <mxGeometry height="40" width="190" x="980" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-37" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1320" y="900" />
+              <mxPoint x="1075" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-25" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Заполнение начальных данных по умолчанию" vertex="1">
+          <mxGeometry height="50" width="180" x="1230" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-26" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.472;entryY=0.018;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="50" x="1080" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="50" x="1191" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-42" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-74" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-104" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-34" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Выбор действия пользователя в главном меню" vertex="1">
+          <mxGeometry height="80" width="250" x="950" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-48" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-45" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-38" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор раздела Сотрудники" vertex="1">
+          <mxGeometry height="60" width="120" x="644.73" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-79" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-155" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="1090" />
+              <mxPoint x="1220" y="910" />
+              <mxPoint x="1075" y="910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-39" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор раздела Справочники" vertex="1">
+          <mxGeometry height="60" width="120" x="1015" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-107" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-106" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1520" y="1090" />
+              <mxPoint x="1520" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-156" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-40" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор раздела Отчеты" vertex="1">
+          <mxGeometry height="60" width="120" x="1460" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-51" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-50">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="536.69" y="1240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-58" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-56" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="613.4000000000001" y="1279.9869596400863" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-67" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-64" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="1240" />
+            </Array>
+            <mxPoint x="690.0600000000002" y="1240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-44" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Выбор действия с сотрудниками" vertex="1">
+          <mxGeometry height="80" width="153.37" x="535.69" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-73" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-44">
+          <mxGeometry relative="1" x="0.285" as="geometry">
+            <mxPoint x="665.73" y="1160" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-153" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-45" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.08293749999999989;" value="Просмотр списка сотрудников" vertex="1">
+          <mxGeometry height="60" width="160" x="624.73" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-54" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-53" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-50" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Поиск сотрудника" vertex="1">
+          <mxGeometry height="60" width="120" x="376.68000000000006" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-137" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="436.7" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-52" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Отображение результатов поиска" vertex="1">
+          <mxGeometry height="60" width="153.37" x="360" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-55" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-52" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-53" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Ввод данных для поиска сотрудника" vertex="1">
+          <mxGeometry height="40" width="153.37" x="360" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-59" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-57" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-56" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Добавление/изменение информации о сотруднике" vertex="1">
+          <mxGeometry height="60" width="120" x="553.38" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-61" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-60" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-57" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Открытие окна ввода данных сотрудника" vertex="1">
+          <mxGeometry height="60" width="120" x="553" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-63" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-62" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-60" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Заполнение данных для добавления/изменения" vertex="1">
+          <mxGeometry height="50" width="153.37" x="537" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-138" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="613" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-62" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Сохранение обновленных данных" vertex="1">
+          <mxGeometry height="60" width="120" x="553" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-71" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-64" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Удаление сотрудника" vertex="1">
+          <mxGeometry height="60" width="120" x="730" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-72" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-65" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор сотрудника для удалания" vertex="1">
+          <mxGeometry height="60" width="120" x="730" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-139" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-66" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Подтверждение удаления" vertex="1">
+          <mxGeometry height="60" width="120" x="730" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-80" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-77">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-75" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Просмотр справочников" vertex="1">
+          <mxGeometry height="60" width="120" x="1015" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-83" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-94" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-77" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Нужно добавить информацию в справочник?" vertex="1">
+          <mxGeometry height="80" width="190" x="876.73" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-86" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-85" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-81" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Ввод данных для добавления" vertex="1">
+          <mxGeometry height="40" width="125" x="909.23" y="1464" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-84" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-81" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-82" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор необходимого справочника" vertex="1">
+          <mxGeometry height="60" width="120" x="911.73" y="1374" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-140" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="971.7" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-85" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Подтверждение добавления" vertex="1">
+          <mxGeometry height="60" width="120" x="911.73" y="1534" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-93" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-90" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-88" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор необходимого справочника" vertex="1">
+          <mxGeometry height="60" width="120" x="1119.23" y="1454" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-92" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-101" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-100">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-89" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Нужно удалить информацию из справочника?" vertex="1">
+          <mxGeometry height="80" width="190" x="1084.23" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-99" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-98" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-90" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор данных для удаления" vertex="1">
+          <mxGeometry height="60" width="120" x="1119.23" y="1534" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-95" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="986.73" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="1066.73" y="1255" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-97" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="1179.23" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-141" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1179.2" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-98" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Подтверждение удаления" vertex="1">
+          <mxGeometry height="60" width="120" x="1119.23" y="1625" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-142" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1333" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-100" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Просмотр справочников" vertex="1">
+          <mxGeometry height="60" width="120" x="1273" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-102" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="1274.23" y="1335" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-109" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-106" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-108" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-106" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Выбор необходимого отчета" vertex="1">
+          <mxGeometry height="60" width="120" x="1461" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-113" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-111" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-119" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-116">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-108" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Нужно сформировать выбранный отчет?" vertex="1">
+          <mxGeometry height="80" width="140" x="1451" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-115" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-111" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-114" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-111" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Формирование отчета" vertex="1">
+          <mxGeometry height="50" width="140" x="1451" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-143" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1521" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-114" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Вывод данных в окно просмотра" vertex="1">
+          <mxGeometry height="60" width="140" x="1451" y="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-121" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-117">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-116" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Нужно экспортировать выбранный отчет?" vertex="1">
+          <mxGeometry height="80" width="140" x="1640" y="1264" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-122" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1709.8653846153848" y="1440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-117" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Формирование отчета" vertex="1">
+          <mxGeometry height="50" width="140" x="1640" y="1374" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-144" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-136">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1710" y="1740" />
+              <mxPoint x="1096.7" y="1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-118" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Запись данных в файл/сохранение файла" vertex="1">
+          <mxGeometry height="60" width="140" x="1640" y="1444" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-123" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="1594" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-124" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="1520" y="1264" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-125" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="1700" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-134" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-128" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-126" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.03857578212398256;" value="Завершение работы/сохранение всех внесенных изменений" vertex="1">
+          <mxGeometry height="60" width="259.23" x="967.12" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-135" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-130" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-128" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Актуализация данных в файле" vertex="1">
+          <mxGeometry height="60" width="274.23" x="959.62" y="1980" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-130" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="Конец" vertex="1">
+          <mxGeometry height="40" width="190" x="1001.74" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-133" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-131" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-131" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="Начало" vertex="1">
+          <mxGeometry height="40" width="190" x="970" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-145" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ghzNRCNtP_BJiA82vdsf-126" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-147" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-148" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="1820" />
+              <mxPoint x="340" y="1180" />
+              <mxPoint x="612.4" y="1180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-150" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-75">
+          <mxGeometry relative="1" x="-0.3774" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="1820" />
+              <mxPoint x="1410" y="1170" />
+            </Array>
+            <mxPoint x="1040" y="1670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-151" edge="1" parent="1" source="ghzNRCNtP_BJiA82vdsf-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="ghzNRCNtP_BJiA82vdsf-106">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1810" y="1820" />
+              <mxPoint x="1810" y="1130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-136" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Вы хотите выйти из программы?" vertex="1">
+          <mxGeometry height="80" width="222" x="985.73" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-146" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="1090" y="1860" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-149" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="915" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-152" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="1211" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-157" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="1960" as="sourcePoint" />
+            <mxPoint x="480" y="1960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-158" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Возвращение назад" vertex="1">
+          <mxGeometry height="30" width="140" x="330" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-159" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="2020" as="sourcePoint" />
+            <mxPoint x="320" y="2020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ghzNRCNtP_BJiA82vdsf-160" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Основной ход программы" vertex="1">
+          <mxGeometry height="30" width="170" x="315" y="1990" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

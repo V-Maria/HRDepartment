@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="oMLCLdn_9kbfc51bywBY">
+    <mxGraphModel dx="-126" dy="2188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-24" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="z_TiuGvJ5mpKXii2D-yB-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-26" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="z_TiuGvJ5mpKXii2D-yB-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-27" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="z_TiuGvJ5mpKXii2D-yB-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-2" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="EmployeeRepository" vertex="1">
+          <mxGeometry height="350" width="330" x="2300" y="-1020" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-3" parent="z_TiuGvJ5mpKXii2D-yB-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;_employees:&amp;nbsp;&lt;/span&gt;List&amp;lt;Employee&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;_departments:&lt;/span&gt;&amp;nbsp;List&amp;lt;Department&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;_positions:&lt;/span&gt;&amp;nbsp;List&amp;lt;Position&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;_educations:&lt;/span&gt;&amp;nbsp;List&amp;lt;Education&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;_employeesFile:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;_referencesFile:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="94" width="330" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-4" parent="z_TiuGvJ5mpKXii2D-yB-2" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="10" width="330" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-5" parent="z_TiuGvJ5mpKXii2D-yB-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="FillReferences(): void&lt;div&gt;SaveEmployees(): void&lt;/div&gt;&lt;div&gt;LoadEmployees(): void&lt;/div&gt;&lt;div&gt;SaveReferences(): void&lt;/div&gt;&lt;div&gt;LoadReferences(): void&lt;/div&gt;&lt;div&gt;SaveAll: void&lt;/div&gt;&lt;div&gt;GetAllEmployees(): List&amp;lt;Employee&amp;gt;&lt;/div&gt;&lt;div&gt;AddEmployee(Employee employee): void&lt;/div&gt;&lt;div&gt;UpdateEmployee(Employee employee): void&amp;nbsp;&lt;/div&gt;&lt;div&gt;DeleteEmployee(int id): void&lt;/div&gt;&lt;div&gt;SearchEmployees(string text): List&amp;lt;Employee&amp;gt;&lt;/div&gt;&lt;div&gt;GetDepartments()/GetEducations()/GetPositions()&lt;br&gt;&lt;div&gt;AddDepartments()/AddEducations()/AddPositions()&lt;/div&gt;&lt;/div&gt;&lt;div&gt;DeleteDepartments()/DeleteEducations()/DeletePositions()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="220" width="330" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-6" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Employee" vertex="1">
+          <mxGeometry height="350" width="190" x="2100" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-7" parent="z_TiuGvJ5mpKXii2D-yB-6" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;_id: int&lt;/div&gt;&lt;div&gt;_lastName:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_firstName:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_middleName:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_gender:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_birthDate:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DateTime&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_educationId: int&lt;/div&gt;&lt;div&gt;_educationName:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_positionId: int&lt;/div&gt;&lt;div&gt;_positionName:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_profession:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_departmentId: int&lt;/div&gt;&lt;div&gt;_departmentName:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_hireDate:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DateTime&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_salary:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;decimal&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_passportSeries:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_passportNumber:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;_address:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="274" width="190" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-8" parent="z_TiuGvJ5mpKXii2D-yB-6" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="190" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-9" parent="z_TiuGvJ5mpKXii2D-yB-6" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="GetFullName(): string&lt;div&gt;GetInfo(): string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="190" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-10" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Department" vertex="1">
+          <mxGeometry height="102" width="190" x="2340" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-11" parent="z_TiuGvJ5mpKXii2D-yB-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;_id: int&lt;/div&gt;&lt;div&gt;_name:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="190" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-12" parent="z_TiuGvJ5mpKXii2D-yB-10" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="190" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-13" parent="z_TiuGvJ5mpKXii2D-yB-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Department(int id, string name)" vertex="1">
+          <mxGeometry height="26" width="190" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-14" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Education" vertex="1">
+          <mxGeometry height="102" width="190" x="2570" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-15" parent="z_TiuGvJ5mpKXii2D-yB-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;_id: int&lt;/div&gt;&lt;div&gt;_name:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="190" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-16" parent="z_TiuGvJ5mpKXii2D-yB-14" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="190" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-17" parent="z_TiuGvJ5mpKXii2D-yB-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Education(int id, string name)" vertex="1">
+          <mxGeometry height="26" width="190" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-18" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Position" vertex="1">
+          <mxGeometry height="102" width="190" x="2780" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-19" parent="z_TiuGvJ5mpKXii2D-yB-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;_id: int&lt;/div&gt;&lt;div&gt;_name:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;string&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="42" width="190" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-20" parent="z_TiuGvJ5mpKXii2D-yB-18" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="190" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-21" parent="z_TiuGvJ5mpKXii2D-yB-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Position(int id, string name)" vertex="1">
+          <mxGeometry height="26" width="190" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-25" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.654;entryY=0.014;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="z_TiuGvJ5mpKXii2D-yB-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-28" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="20" width="10" x="2460" y="-660" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-33" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.587;entryY=1.038;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;" target="z_TiuGvJ5mpKXii2D-yB-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-34" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.584;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;" target="z_TiuGvJ5mpKXii2D-yB-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z_TiuGvJ5mpKXii2D-yB-35" edge="1" parent="1" source="z_TiuGvJ5mpKXii2D-yB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.564;entryY=1.003;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;" target="z_TiuGvJ5mpKXii2D-yB-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
